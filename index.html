@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -607,12 +606,11 @@ header {
     box-shadow: 0 0 30px rgba(109,74,255,.25);
 }
 
-/* GAMBAR SERLI STORE PERSEGI PANJANG */
 .project-image {
     width: 100%;
     height: 240px;
     object-fit: cover;
-    object-position: center;
+    object-position: top;
     display: block;
     background: #10182c;
 }
@@ -1174,11 +1172,10 @@ footer p {
 
             <div class="project-card">
 
-                <!-- GAMBAR SERLI STORE PERSEGI PANJANG -->
                 <img
                     src="begron serli store.jpg"
                     alt="Tampilan website Serli Store"
-                    class="project-image"
+                    class="begron serli store.jpg"
                 >
 
                 <div class="project-info">
@@ -1558,7 +1555,7 @@ function createParticles() {
             y: Math.random() * height,
             radius: Math.random() * 2 + .5,
             speedX: (Math.random() - .5) * .5,
-            speedY: (Math.random() - .5) * -.6 - .1,
+            speedY: Math.random() * -.6 - .1,
             alpha: Math.random() * .7 + .2,
             color: Math.random() > .5 ? "168,85,247" : "39,223,255"
         });
