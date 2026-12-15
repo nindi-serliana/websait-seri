@@ -775,6 +775,23 @@ header {
     overflow-wrap: anywhere;
 }
 
+/* IKON SOSIAL MEDIA TAMBAHAN */
+.social-svg {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 10px;
+    fill: currentColor;
+    color: var(--purple-light);
+    filter: drop-shadow(0 0 7px rgba(168,85,247,.65));
+    transition: .3s;
+}
+
+.contact-card:hover .social-svg {
+    color: var(--cyan);
+    filter: drop-shadow(0 0 10px rgba(39,223,255,.8));
+    transform: scale(1.12);
+}
+
 /* FOOTER */
 footer {
     background: rgba(2,1,10,.96);
@@ -1334,6 +1351,7 @@ footer p {
 
         <div class="contact-grid">
 
+            <!-- INSTAGRAM PRIBADI -->
             <a
                 href="https://www.instagram.com/nindia6255/"
                 target="_blank"
@@ -1345,6 +1363,7 @@ footer p {
                 <p>@nindia6255</p>
             </a>
 
+            <!-- EMAIL -->
             <a
                 href="mailto:Serliananindi@gmail.com"
                 class="contact-card"
@@ -1354,6 +1373,7 @@ footer p {
                 <p>Serliananindi@gmail.com</p>
             </a>
 
+            <!-- WHATSAPP -->
             <a
                 href="https://wa.me/6285945599813"
                 target="_blank"
@@ -1363,6 +1383,51 @@ footer p {
                 <div class="contact-icon">💬</div>
                 <h3>WhatsApp</h3>
                 <p>085945599813</p>
+            </a>
+
+            <!-- INSTAGRAM NINDI STORE -->
+            <a
+                href="https://www.instagram.com/nindistore.id/"
+                target="_blank"
+                rel="noopener"
+                class="contact-card"
+            >
+                <svg class="social-svg" viewBox="0 0 24 24"
+                aria-label="Instagram">
+                    <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+                </svg>
+                <h3>Instagram Store</h3>
+                <p>@nindistore.id</p>
+            </a>
+
+            <!-- TIKTOK MYSTORE -->
+            <a
+                href="https://www.tiktok.com/@mystore"
+                target="_blank"
+                rel="noopener"
+                class="contact-card"
+            >
+                <svg class="social-svg" viewBox="0 0 24 24"
+                aria-label="TikTok">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.1V2h-3.4v13.67a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 1 1 2.9-2.9c0-.22-.02-.43-.05-.64V11.6a6.35 6.35 0 1 0 6.85 6.34V11a8.18 8.18 0 0 0 4.78 1.53V9.14a4.85 4.85 0 0 1-4.41-2.45z"/>
+                </svg>
+                <h3>TikTok</h3>
+                <p>@mystore</p>
+            </a>
+
+            <!-- FACEBOOK CEO MUDA -->
+            <a
+                href="https://www.facebook.com/search/top?q=CEO%20Muda"
+                target="_blank"
+                rel="noopener"
+                class="contact-card"
+            >
+                <svg class="social-svg" viewBox="0 0 24 24"
+                aria-label="Facebook">
+                    <path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14C16.5 3.05 15.43 3 14.19 3c-2.6 0-4.38 1.58-4.38 4.48V9.6H7v3.2h2.81V21h3.69z"/>
+                </svg>
+                <h3>Facebook</h3>
+                <p>CEO Muda</p>
             </a>
 
         </div>
